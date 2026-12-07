@@ -1,0 +1,25 @@
+{
+  "name": "Bible Overview Reading Plan 2027",
+  "short_name": "Bible Plan 2027",
+  "description": "A year of Bible reading: five readings a week and a memory verse, with ESV-UK links.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101a33",
+  "theme_color": "#1e40af",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
