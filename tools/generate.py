@@ -12,7 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 XLSX = ROOT / "K5DnNkap-2027 Bible Reading Plan ESV.xlsx"
 WEEKS_DIR = ROOT / "weeks"
 
-BG_BASE = "https://www.biblegateway.com/passage/?version=ESV-UK&search="
+BG_BASE = "https://www.biblegateway.com/passage/?search="
+BG_VERSION = "&version=ESVUK"
 
 SECTIONS = {
     "I. KNOWING THE HEART OF GOD THE FATHER": {
@@ -50,7 +51,7 @@ def norm_search(s):
 
 def bg_link(*refs):
     search = "; ".join(norm_search(r) for r in refs if clean(r))
-    return BG_BASE + quote(search)
+    return BG_BASE + quote(search) + BG_VERSION
 
 
 def esc(s):
