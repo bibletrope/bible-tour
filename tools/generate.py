@@ -244,7 +244,7 @@ def main():
              "./manifest.webmanifest", "./assets/splash-bg.svg", "./icons/icon.svg"]
     pages += [f"./weeks/week-{w['num']:02d}.html" for w in weeks]
     assets_js = ",\n    ".join(f"'{p}'" for p in pages)
-    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v5';
+    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v6';
 const ASSETS = [
     {assets_js}
 ];
