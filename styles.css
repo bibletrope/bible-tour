@@ -58,15 +58,16 @@ body {
 
 .splash-brand {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 1.25rem;
-  text-align: left;
+  gap: 1rem;
+  text-align: center;
 }
 .splash-logo { height: clamp(80px, 18vw, 140px); width: auto; }
 .splash-brand h1 { margin: 0; }
-.splash-brand .enter { flex-basis: 100%; text-align: center; margin: 0 auto; }
+.splash-brand .splash-sub { margin: 0; opacity: 0.92; }
+.splash-brand .enter { margin: 0.5rem auto 0; }
 
 /* ---------- Shared header ---------- */
 .section-header {

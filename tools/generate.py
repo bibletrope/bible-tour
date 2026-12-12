@@ -215,8 +215,9 @@ def splash_page():
     return PAGE_HEAD.format(theme_color="#0c2414", root="", title="The Bible Tour Plan 2027") + """
 <div class="splash">
   <div class="splash-inner splash-brand">
-    <img class="splash-logo" src="assets/btr-logo.svg" alt="The Bible Tour logo">
+    <img class="splash-logo" src="assets/logo.svg" alt="The Bible Tour logo">
     <h1>The Bible Tour Plan 2027</h1>
+    <p class="splash-sub">Read through the Bible in overview \u2014 five readings a week, with a memory verse to carry.</p>
     <a class="enter" href="home.html">Start Reading</a>
   </div>
 </div>
@@ -244,7 +245,7 @@ def main():
              "./manifest.webmanifest", "./assets/splash-bg.svg", "./icons/icon.svg"]
     pages += [f"./weeks/week-{w['num']:02d}.html" for w in weeks]
     assets_js = ",\n    ".join(f"'{p}'" for p in pages)
-    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v6';
+    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v7';
 const ASSETS = [
     {assets_js}
 ];
