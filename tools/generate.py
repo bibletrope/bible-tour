@@ -17,15 +17,15 @@ BG_VERSION = "&version=ESVUK"
 
 SECTIONS = {
     "I. KNOWING THE HEART OF GOD THE FATHER": {
-        "title": "I. Knowing the Heart of God the Father", "color": "#1e40af",
+        "title": "I. Knowing the Heart of God the Father", "color": "#b91c1c",
     },
     "II. TRUSTING THE WORK OF CHRIST THE SON": {
-        "title": "II. Trusting the Work of Christ the Son", "color": "#7e22ce",
+        "title": "II. Trusting the Work of Christ the Son", "color": "#ea580c",
     },
     "III. LIVING THE LIFE OF THE HOLY SPIRIT": {
-        "title": "III. Living the Life of the Holy Spirit", "color": "#15803d",
+        "title": "III. Living the Life of the Holy Spirit", "color": "#a16207",
     },
-    "GOD'S WORD": {"title": "God's Word", "color": "#c2410c"},
+    "GOD'S WORD": {"title": "God's Word", "color": "#3f6212"},
     "MONTHLY": {"title": "Monthly Memory Verses", "color": "#334155"},
 }
 
@@ -133,7 +133,7 @@ PAGE_HEAD = """<!DOCTYPE html>
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="{root}manifest.webmanifest">
 <link rel="stylesheet" href="{root}styles.css">
-<link rel="icon" href="{root}icons/icon.svg">
+<link rel="icon" href="{root}icons/btr-favicon.svg">
 <title>{title}</title>
 </head>
 <body>
@@ -199,8 +199,8 @@ def home_page(weeks, months):
             f'<a class="week-btn" style="background:{sec["color"]}" href="weeks/week-{w["num"]:02d}.html" data-week="{w["num"]}">'
             f'<span class="wb-label">Week {w["num"]}<br>{month}</span>'
             f'<span class="wb-progress" data-progress-for="{w["num"]}"></span></a>')
-    return PAGE_HEAD.format(theme_color="#1e40af", root="", title="Bible Plan 2027 \u00b7 Home") + f"""
-<header class="section-header" style="background:#1e40af">
+    return PAGE_HEAD.format(theme_color="#0c2414", root="", title="Bible Plan 2027 \u00b7 Home") + f"""
+<header class="section-header" style="background:#0c2414">
   <h1>Bible Overview Reading Plan 2027</h1>
 </header>
 <main class="home">
@@ -212,12 +212,11 @@ def home_page(weeks, months):
 
 
 def splash_page():
-    return PAGE_HEAD.format(theme_color="#101a33", root="", title="The Bible Tour Plan 2027") + """
+    return PAGE_HEAD.format(theme_color="#0c2414", root="", title="The Bible Tour Plan 2027") + """
 <div class="splash">
   <div class="splash-inner splash-brand">
     <img class="splash-logo" src="assets/btr-logo.svg" alt="The Bible Tour logo">
     <h1>The Bible Tour Plan 2027</h1>
-    <p>Read through the Bible in overview — five readings a week, with a memory verse to carry.</p>
     <a class="enter" href="home.html">Start Reading</a>
   </div>
 </div>
@@ -283,11 +282,11 @@ self.addEventListener('fetch', (event) => {{
         "scope": "./",
         "display": "standalone",
         "orientation": "portrait",
-        "background_color": "#101a33",
-        "theme_color": "#1e40af",
+        "background_color": "#0c2414",
+        "theme_color": "#0c2414",
         "icons": [
-            {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
-            {"src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"},
+            {"src": "icons/btr-favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"},
+            {"src": "icons/btr-favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"},
         ],
     }, indent=2))
 

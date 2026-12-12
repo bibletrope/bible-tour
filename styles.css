@@ -3,7 +3,7 @@
   --muted: #6b7280;
   --card: #ffffff;
   --bg: #f3f4f6;
-  --accent: #1e40af;
+  --accent: #b91c1c;
 }
 
 * { box-sizing: border-box; }
@@ -21,9 +21,9 @@ body {
   min-height: 100vh;
   min-height: 100svh;
   background:
-    linear-gradient(rgba(10, 16, 38, 0.45), rgba(10, 16, 38, 0.65)),
+    linear-gradient(rgba(12, 36, 20, 0.45), rgba(12, 36, 20, 0.65)),
     url("assets/splash-bg.svg") center / cover no-repeat,
-    linear-gradient(160deg, #101a33, #3a2a6d);
+    linear-gradient(160deg, #0c2414, #2f4636);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -153,17 +153,17 @@ main { max-width: 46rem; margin: 0 auto; padding: 1rem 1rem 3rem; }
 
 .reading-link {
   display: inline-block;
-  background: #eef2ff;
-  color: var(--accent);
+  background: #fef3c7;
+  color: #b45309;
   font-weight: 600;
   text-decoration: none;
-  border: 1px solid #c7d2fe;
+  border: 1px solid #fcd34d;
   border-radius: 999px;
   padding: 0.3rem 0.9rem;
   font-size: 0.92rem;
 }
 
-.reading-link:active { background: #e0e7ff; }
+.reading-link:active { background: #fde68a; }
 
 /* ---------- Memory verse ---------- */
 .divider { border: none; border-top: 2px dashed #d1d5db; margin: 1.75rem 0 1.25rem; }
