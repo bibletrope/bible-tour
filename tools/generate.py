@@ -212,11 +212,12 @@ def home_page(weeks, months):
 
 
 def splash_page():
-    return PAGE_HEAD.format(theme_color="#101a33", root="", title="Welcome \u00b7 Bible Plan 2027") + """
+    return PAGE_HEAD.format(theme_color="#101a33", root="", title="The Bible Tour Plan 2027") + """
 <div class="splash">
-  <div class="splash-inner">
-    <h1>Welcome to Bible Overview Reading Plan 2027</h1>
-    <p>Read through the Bible in a year \u2014 five readings a week, with a memory verse to carry.</p>
+  <div class="splash-inner splash-brand">
+    <img class="splash-logo" src="assets/btr-logo.svg" alt="The Bible Tour logo">
+    <h1>The Bible Tour Plan 2027</h1>
+    <p>Read through the Bible in overview — five readings a week, with a memory verse to carry.</p>
     <a class="enter" href="home.html">Start Reading</a>
   </div>
 </div>

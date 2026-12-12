@@ -56,6 +56,18 @@ body {
 
 .enter:active { transform: scale(0.97); }
 
+.splash-brand {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  text-align: left;
+}
+.splash-logo { height: clamp(80px, 18vw, 140px); width: auto; }
+.splash-brand h1 { margin: 0; }
+.splash-brand .enter { flex-basis: 100%; text-align: center; margin: 0 auto; }
+
 /* ---------- Shared header ---------- */
 .section-header {
   color: #fff;
