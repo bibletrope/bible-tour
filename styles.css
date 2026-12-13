@@ -189,3 +189,14 @@ main { max-width: 46rem; margin: 0 auto; padding: 1rem 1rem 3rem; }
 @media (min-width: 640px) {
   .grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
 }
+
+/* ---------- Credit ---------- */
+
+.credit {
+  font-size: 0.8rem;
+  opacity: 0.75;
+  margin: 1.5rem 0 0;
+  text-align: center;
+}
+.splash .credit { color: #fff; }
+.credit a { color: inherit; font-weight: 600; }

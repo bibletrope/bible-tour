@@ -204,9 +204,11 @@ def home_page(weeks, months):
   <h1>Bible Overview Reading Plan 2027</h1>
 </header>
 <main class="home">
-  <p class="theme">One chapter a day, Monday to Friday \u2014 tick each reading as you go.</p>
+  <p class="theme">Five days of reading a week — tick the box to track your progress. Use Saturday and Sunday to catch up.</p>
   <div class="grid">{''.join(buttons)}
   </div>
+
+  <footer class="credit">by <a href="https://praiseefc.org" target="_blank" rel="noopener">Praise Church</a></footer>
 </main>
 """ + PAGE_FOOT.format(root="")
 
@@ -219,6 +221,7 @@ def splash_page():
     <h1>The Bible Tour Plan 2027</h1>
     <p class="splash-sub">Read through the Bible in overview \u2014 five readings a week, with a memory verse to carry.</p>
     <a class="enter" href="home.html">Start Reading</a>
+    <p class="credit">by <a href="https://praiseefc.org" target="_blank" rel="noopener">Praise Church</a></p>
   </div>
 </div>
 """ + PAGE_FOOT.format(root="")
@@ -245,7 +248,7 @@ def main():
              "./manifest.webmanifest", "./assets/splash-bg.svg", "./icons/icon.svg"]
     pages += [f"./weeks/week-{w['num']:02d}.html" for w in weeks]
     assets_js = ",\n    ".join(f"'{p}'" for p in pages)
-    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v8';
+    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v9';
 const ASSETS = [
     {assets_js}
 ];
