@@ -1,4 +1,4 @@
-const CACHE = 'brp2027-v7';
+const CACHE = 'brp2027-v8';
 const ASSETS = [
     './',
     './index.html',

@@ -17,15 +17,15 @@ BG_VERSION = "&version=ESVUK"
 
 SECTIONS = {
     "I. KNOWING THE HEART OF GOD THE FATHER": {
-        "title": "I. Knowing the Heart of God the Father", "color": "#b91c1c",
+        "title": "I. Knowing the Heart of God the Father", "color": "#6e2970",
     },
     "II. TRUSTING THE WORK OF CHRIST THE SON": {
-        "title": "II. Trusting the Work of Christ the Son", "color": "#ea580c",
+        "title": "II. Trusting the Work of Christ the Son", "color": "#983756",
     },
     "III. LIVING THE LIFE OF THE HOLY SPIRIT": {
-        "title": "III. Living the Life of the Holy Spirit", "color": "#a16207",
+        "title": "III. Living the Life of the Holy Spirit", "color": "#c2570f",
     },
-    "GOD'S WORD": {"title": "God's Word", "color": "#3f6212"},
+    "GOD'S WORD": {"title": "God's Word", "color": "#197600"},
     "MONTHLY": {"title": "Monthly Memory Verses", "color": "#334155"},
 }
 
@@ -245,7 +245,7 @@ def main():
              "./manifest.webmanifest", "./assets/splash-bg.svg", "./icons/icon.svg"]
     pages += [f"./weeks/week-{w['num']:02d}.html" for w in weeks]
     assets_js = ",\n    ".join(f"'{p}'" for p in pages)
-    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v7';
+    write(ROOT / "sw.js", f"""const CACHE = 'brp2027-v8';
 const ASSETS = [
     {assets_js}
 ];
